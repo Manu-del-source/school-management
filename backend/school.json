@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": "1776458050705",
+      "name": "Emmanuel Admin",
+      "email": "emma@school.com",
+      "password": "$2b$10$n9qLZ8QmSql6oUpQnVHCueIAEwBO4gSLXdoC.S1oFG6FzyuU/CX/y",
+      "role": "admin",
+      "createdAt": "2026-04-17T20:34:10.706Z"
+    },
+    {
+      "id": "1776534652901",
+      "name": "Student Test",
+      "email": "student@school.com",
+      "password": "$2b$10$Yuw52KXnUumG0JDLrNr6iut90TgXbUknqegpbOUYxv7D3EhGZReTK",
+      "role": "student",
+      "admissionNumber": "STU-999",
+      "createdAt": "2026-04-18T17:50:52.901Z"
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "name": "Physical Sciences",
+      "teacherId": "t1",
+      "description": "Advanced Physics and Chemistry"
+    },
+    {
+      "id": "c2",
+      "name": "Mathematics (Pure)",
+      "teacherId": "t1",
+      "description": "Calculus and Algebra"
+    }
+  ],
+  "transactions": [],
+  "assignments": [
+    {
+      "id": "a1",
+      "title": "Quantum Mechanics Intro",
+      "courseId": "c1",
+      "studentId": "1776458050705",
+      "dueDate": "2026-05-01T23:59:59Z",
+      "status": "pending",
+      "grade": null
+    }
+  ],
+  "attendance": [
+    {
+      "id": "att1",
+      "userId": "1776458050705",
+      "date": "2026-04-18",
+      "status": "present"
+    }
+  ],
+  "resources": [
+    {
+      "id": "r1",
+      "name": "Physics Lab",
+      "type": "facility",
+      "status": "available",
+      "location": "Block A, Room 102"
+    },
+    {
+      "id": "r2",
+      "name": "Projector #4",
+      "type": "equipment",
+      "status": "assigned",
+      "assignedTo": "t1"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n1",
+      "userId": "1776458050705",
+      "message": "Welcome to the updated School Management System!",
+      "type": "info",
+      "timestamp": "2026-04-18T12:00:00Z",
+      "read": false
+    }
+  ],
+  "exams": [
+    {
+      "id": "e1",
+      "courseId": "c1",
+      "date": "2026-05-02T09:00:00Z",
+      "room": "Hall B",
+      "duration": "2h",
+      "resultLogged": false
+    }
+  ],
+  "auditLogs": [
+    {
+      "id": "log1",
+      "userId": "1776458050705",
+      "action": "SYSTEM_EXPANSION",
+      "details": "Initialized expanded database structure",
+      "timestamp": "2026-04-18T15:00:00Z"
+    }
+  ],
+  "gamification": {
+    "points": {
+      "1776458050705": 150
+    },
+    "badges": {
+      "1776458050705": [
+        "early_adopter"
+      ]
+    }
+  }
+}
